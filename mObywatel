@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mObywatel - Strona</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <!-- Pasek główny -->
+  <header class="bg-white shadow-md p-4 flex justify-between items-center">
+    <h1 class="text-xl font-semibold">mObywatel</h1>
+    <span class="text-blue-600 font-medium">PL</span>
+  </header>  <!-- Główna zawartość -->  <main class="p-4 space-y-4">
+    <!-- Karta: mDowód -->
+    <div class="bg-white rounded-xl shadow-md p-4 flex items-center justify-between">
+      <div>
+        <h2 class="text-lg font-bold">mDowód</h2>
+        <p class="text-sm text-gray-500">Twój elektroniczny dowód osobisty</p>
+      </div>
+      <button class="text-blue-600 font-semibold">Otwórz</button>
+    </div><!-- Karta: mPrawo Jazdy -->
+<div class="bg-white rounded-xl shadow-md p-4 flex items-center justify-between">
+  <div>
+    <h2 class="text-lg font-bold">mPrawo Jazdy</h2>
+    <p class="text-sm text-gray-500">Informacje o Twoim prawie jazdy</p>
+  </div>
+  <button class="text-blue-600 font-semibold">Otwórz</button>
+</div>
+
+<!-- Karta: mPojazd -->
+<div class="bg-white rounded-xl shadow-md p-4 flex items-center justify-between">
+  <div>
+    <h2 class="text-lg font-bold">mPojazd</h2>
+    <p class="text-sm text-gray-500">Twoje pojazdy i dane rejestracyjne</p>
+  </div>
+  <button class="text-blue-600 font-semibold">Otwórz</button>
+</div>
+
+  </main>  <!-- Pasek dolny -->  <footer class="fixed bottom-0 w-full bg-white border-t p-3 flex justify-around">
+    <button class="text-blue-600 font-medium">Start</button>
+    <button class="text-gray-500">Dokumenty</button>
+    <button class="text-gray-500">Więcej</button>
+  </footer>
+</body>
+</html>
